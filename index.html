@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="game-card">
+            <div id="hint">PREMI START PER INIZIARE</div>
+            
+            <div id="timer-display">30</div>
+            
+            <div class="score-container">
+                Punteggio: <span id="score-count">0</span>
+            </div>
+
+            <div id="song-number">CANZONE: -</div>
+
+            <div class="controls">
+                <button id="timer-button" class="btn-start">START</button>
+                <div class="action-buttons">
+                    <button id="score-button" class="btn-game" disabled>INDOVINATA! +1</button>
+                    <button id="skip-button" class="btn-skip" disabled>NON LA SO</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
